@@ -2,7 +2,7 @@
   "note": "Fork of RevenueCat's MIT SDK, maintained by RevenueDot, not affiliated with RevenueCat.",
   "pipeline": "https://github.com/revenuedot/revenuedot/tree/main/scripts/forks",
   "rules": "scripts/forks/rules/purchases-unity.json",
-  "rulesSha256": "f2fe9539a43f98420480cf44e6eaae4da26cc94dbb9318bbe3d12cc5c36d34c1",
+  "rulesSha256": "b39ec66dd8f2ba55b14639d2a108d1a1f85d30f48404e935e877ffb0e9859389",
   "upstream": {
     "repo": "https://github.com/RevenueCat/purchases-unity",
     "mergeBase": "12a7dece674d3187ef118d67f93785d03a866bbb"
